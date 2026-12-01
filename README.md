@@ -57,6 +57,7 @@
 * **[Marketo REST API](https://developers.marketo.com/rest-api/)** – Sync data across lead lifecycle and attribution.
 * **[Customer.io](https://customer.io/docs/api/)** – Trigger messages via API.
 * **[SendGrid](https://docs.sendgrid.com/)** – Email campaign and transactional email automation.
+* **[Firmable API Starter Kit](https://github.com/Firmable/firmable-api-gtm-starter-kit)** – Python and TypeScript recipes that call the Firmable REST API on a list of companies and write a report.
 
 ## Growth Engineering Tools
 
