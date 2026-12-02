@@ -84,6 +84,7 @@
 * **[Growth Loops by Reforge](https://www.reforge.com/blog/growth-loops)** – Systemic models for GTM.
 * **[GTM Tech Stack Playbook](https://openviewpartners.com/blog/gtm-tech-stack/)** – Overview of tools and architecture.
 * **[Growth Model Templates](https://growth.design/)** – Mental models and case studies for product growth.
+* **[Dashboard That Tells the Truth](https://github.com/rhutula-jadhav/dashboard-that-tells-the-truth)** – A 7-step checklist to stop GTM dashboards from inflating risk and double-counting work, so leadership gets numbers it can trust.
 
 ## Communities
 
