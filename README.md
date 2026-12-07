@@ -64,6 +64,7 @@
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
+* **[Kling AI](https://kling.ai/)** – AI video and 4K visual generation platform with open-source [Agent Skills](https://github.com/klingai-tech/skills) and remote OAuth 2.1 MCP (`https://kling.ai/mcp/plugin`) for programmatic GTM creative and product launch videos.
 
 ## Data Infrastructure
 
