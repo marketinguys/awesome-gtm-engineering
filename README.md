@@ -90,6 +90,7 @@
 * **[GTM Engineers (LinkedIn)](https://www.linkedin.com/search/results/all/?keywords=gtm%20engineering)** – Emerging community of GTM-focused engineers.
 * **[r/GrowthHacking](https://www.reddit.com/r/GrowthHacking/)** – Insights on growth systems and tech.
 * **[Modern Data Stack Slack](https://www.moderndatastack.xyz/slack)** – Data engineers and GTM specialists.
+* **[Clay Club directory](https://clayclub.host)** – Independent list of in-person Clay Club meetups by city, with hosts and next events.
 
 ## Contributing
 
