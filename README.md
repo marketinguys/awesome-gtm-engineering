@@ -36,6 +36,7 @@
 * **[UTM.io](https://utm.io/)** – Manage and track UTM parameters at scale.
 * **[Funnel](https://funnel.io/)** – Multi-touch attribution and marketing data unification.
 * **[Open Pixel](https://openpixel.dev/)** – Open-source pixel tracking library.
+* **[Bulk UTM Link Builder](https://radarmakers.com/tools/utm-link-builder)** – Builds UTM links for many pages and channels from a CSV and exports a campaign sheet.
 
 ## Analytics & Event Instrumentation
 
