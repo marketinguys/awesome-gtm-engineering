@@ -24,6 +24,8 @@
 * **[What is GTM Engineering?](https://www.lennysnewsletter.com/p/gtm-engineering)** – A breakdown of this emerging role.
 * **[Growth Engineering Handbook](https://amplitude.com/blog/growth-engineering)** – Building systems for growth and analytics.
 
+* **[Zapier vs Make vs n8n: Which Automation Platform Fits Your Stack?](https://honokasoftware-ai.github.io/automation-tools/zapier-vs-make-vs-n8n.html)** – Hands-on comparison of pricing, execution model, and when each tool fits a GTM stack.
+
 ## GTM Engineering Foundations
 
 * **[Segment Docs](https://segment.com/docs/)** – Customer data infrastructure basics.
