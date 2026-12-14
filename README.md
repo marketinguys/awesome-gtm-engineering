@@ -43,6 +43,7 @@
 * **[Amplitude](https://amplitude.com/)** – Event tracking and growth analytics.
 * **[Heap](https://heap.io/)** – Autocapturing event data with retroactive analysis.
 * **[Plausible](https://plausible.io/)** – Lightweight, privacy-first web analytics.
+* **[TrustAnalytics](https://www.trustcomponent.com/en/products/analytics)** – Website analytics with cookieless page views, custom events, and conversion goals.
 
 ## Web Tagging & GTM Platforms
 
