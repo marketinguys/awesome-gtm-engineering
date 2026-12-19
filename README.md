@@ -64,6 +64,7 @@
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
+* **[traxy](https://traxy.ai/)** - AI GTM engine for B2B teams with a remote MCP server (`https://api.traxy.ai/api/v1/mcp`) and `npx -y traxy-mcp` to find B2B leads, run ICP prospecting, and prepare LinkedIn and email outbound.
 
 ## Data Infrastructure
 
