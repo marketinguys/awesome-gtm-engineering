@@ -64,6 +64,7 @@
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
+* **[Momentum AI](https://agents.needmomentum.com/ai-managed-agents/)** - Managed AI agents for RevOps, inbox triage, phones, weekly reporting, and free public site/readiness tools with human sign-off.
 
 ## Data Infrastructure
 
