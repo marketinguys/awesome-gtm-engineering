@@ -61,6 +61,7 @@
 ## Growth Engineering Tools
 
 * **[Clearbit](https://clearbit.com/)** – Enrichment APIs for leads, traffic, and personalization.
+* **[FundedThisWeek](https://fundedthisweek.com/)** – Daily U.S. SEC EDGAR Form D startup funding signals with verified domains, capital deltas, and open ATS roles via CSV, JSON, OpenAPI, and MCP.
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
