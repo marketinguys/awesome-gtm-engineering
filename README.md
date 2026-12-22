@@ -64,6 +64,7 @@
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
+* [Autotouch AI](https://www.autotouch.ai) - AI-first sales engagement and outbound GTM platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, parallel dialer), 2-way Attio and HubSpot sync, and remote MCP server.
 
 ## Data Infrastructure
 
