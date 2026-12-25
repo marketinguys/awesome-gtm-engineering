@@ -34,6 +34,7 @@
 
 * **[Snowplow](https://snowplow.io/)** – First-party event tracking infrastructure.
 * **[UTM.io](https://utm.io/)** – Manage and track UTM parameters at scale.
+* **[DigiSkala UTM Link Builder](https://digiskala.com/utm-link-builder/)** – Free browser-based UTM builder with channel presets and enforced lowercase naming conventions, no sign-up.
 * **[Funnel](https://funnel.io/)** – Multi-touch attribution and marketing data unification.
 * **[Open Pixel](https://openpixel.dev/)** – Open-source pixel tracking library.
 
