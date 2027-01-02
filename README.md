@@ -62,6 +62,7 @@
 
 * **[Clearbit](https://clearbit.com/)** – Enrichment APIs for leads, traffic, and personalization.
 * **[Mutiny](https://www.mutinyhq.com/)** – Website personalization with no-code rules and APIs.
+* **[SponsorRadar](https://www.sponsorradar.io)** – Podcast and newsletter sponsorship intelligence directory with 5,000+ indexed shows, active sponsor renewal tracking, and CPM rate benchmarks.
 * **[VWO](https://vwo.com/)** – Testing and experimentation platform.
 * **[Statsig](https://www.statsig.com/)** – Feature gating + experimentation.
 
